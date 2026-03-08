@@ -1,0 +1,97 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-09 00:40:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "planning_section",
+  "enable_project",
+  "enable_project_template",
+  "execution_section",
+  "enable_task",
+  "enable_timesheet",
+  "follow_up_section",
+  "enable_project_issue",
+  "enable_project_update"
+ ],
+ "fields": [
+  {
+   "fieldname": "planning_section",
+   "fieldtype": "Section Break",
+   "label": "Planning"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_project",
+   "fieldtype": "Check",
+   "label": "Enable Project"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_project_template",
+   "fieldtype": "Check",
+   "label": "Enable Project Template"
+  },
+  {
+   "fieldname": "execution_section",
+   "fieldtype": "Section Break",
+   "label": "Execution"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_task",
+   "fieldtype": "Check",
+   "label": "Enable Task"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_timesheet",
+   "fieldtype": "Check",
+   "label": "Enable Timesheet"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow Up"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_project_issue",
+   "fieldtype": "Check",
+   "label": "Enable Project Issue"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_project_update",
+   "fieldtype": "Check",
+   "label": "Enable Project Update"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-03-09 00:40:00.000000",
+ "modified_by": "Administrator",
+ "module": "Hicom Feature Manager",
+ "name": "Projects Feature Manager",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

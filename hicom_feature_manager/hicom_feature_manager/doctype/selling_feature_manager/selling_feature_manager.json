@@ -1,0 +1,150 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-08 12:34:21.387107",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "quotation_section",
+  "enable_quotation",
+  "sales_order_section",
+  "enable_sales_order",
+  "delivery_section",
+  "enable_delivery_note",
+  "enable_installation_note",
+  "invoice_section",
+  "enable_sales_invoice",
+  "enable_sales_return",
+  "payments_section",
+  "enable_payment",
+  "enable_payment_request",
+  "inter_company_section",
+  "enable_internal_purchase_order",
+  "enable_internal_purchase_receipt",
+  "enable_internal_purchase_invoice"
+ ],
+ "fields": [
+  {
+   "fieldname": "quotation_section",
+   "fieldtype": "Section Break",
+   "label": "Quotation"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_quotation",
+   "fieldtype": "Check",
+   "label": "Enable Quotation"
+  },
+  {
+   "fieldname": "sales_order_section",
+   "fieldtype": "Section Break",
+   "label": "Sales Order"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_sales_order",
+   "fieldtype": "Check",
+   "label": "Enable Sales Order"
+  },
+  {
+   "fieldname": "delivery_section",
+   "fieldtype": "Section Break",
+   "label": "Delivery"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_delivery_note",
+   "fieldtype": "Check",
+   "label": "Enable Delivery Note"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_installation_note",
+   "fieldtype": "Check",
+   "label": "Enable Installation Note"
+  },
+  {
+   "fieldname": "invoice_section",
+   "fieldtype": "Section Break",
+   "label": "Invoice"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_sales_invoice",
+   "fieldtype": "Check",
+   "label": "Enable Sales Invoice"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_sales_return",
+   "fieldtype": "Check",
+   "label": "Enable Sales Return"
+  },
+  {
+   "fieldname": "payments_section",
+   "fieldtype": "Section Break",
+   "label": "Payments"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_payment",
+   "fieldtype": "Check",
+   "label": "Enable Payment"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_payment_request",
+   "fieldtype": "Check",
+   "label": "Enable Payment Request"
+  },
+  {
+   "fieldname": "inter_company_section",
+   "fieldtype": "Section Break",
+   "label": "Inter Company"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_internal_purchase_order",
+   "fieldtype": "Check",
+   "label": "Enable Internal Purchase Order"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_internal_purchase_receipt",
+   "fieldtype": "Check",
+   "label": "Enable Internal Purchase Receipt"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_internal_purchase_invoice",
+   "fieldtype": "Check",
+   "label": "Enable Internal Purchase Invoice"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-03-08 16:26:58.945527",
+ "modified_by": "Administrator",
+ "module": "Hicom Feature Manager",
+ "name": "Selling Feature Manager",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

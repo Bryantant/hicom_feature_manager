@@ -1,0 +1,157 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-08 13:23:09.310750",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "material_request_section",
+  "enable_material_request",
+  "quotation_section",
+  "enable_request_for_quotation",
+  "enable_supplier_quotation",
+  "order_section",
+  "enable_purchase_order",
+  "enable_internal_sales_order",
+  "receipt_section",
+  "enable_purchase_receipt",
+  "enable_purchase_return",
+  "enable_internal_delivery_note",
+  "invoice_section",
+  "enable_purchase_invoice",
+  "enable_internal_sales_invoice",
+  "payments_section",
+  "enable_payment",
+  "enable_payment_request"
+ ],
+ "fields": [
+  {
+   "fieldname": "material_request_section",
+   "fieldtype": "Section Break",
+   "label": "Material Request"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_material_request",
+   "fieldtype": "Check",
+   "label": "Enable Material Request"
+  },
+  {
+   "fieldname": "quotation_section",
+   "fieldtype": "Section Break",
+   "label": "Quotation"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_request_for_quotation",
+   "fieldtype": "Check",
+   "label": "Enable Request for Quotation"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_supplier_quotation",
+   "fieldtype": "Check",
+   "label": "Enable Supplier Quotation"
+  },
+  {
+   "fieldname": "order_section",
+   "fieldtype": "Section Break",
+   "label": "Purchase Order"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_purchase_order",
+   "fieldtype": "Check",
+   "label": "Enable Purchase Order"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_internal_sales_order",
+   "fieldtype": "Check",
+   "label": "Enable Internal Sales Order"
+  },
+  {
+   "fieldname": "receipt_section",
+   "fieldtype": "Section Break",
+   "label": "Purchase Receipt"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_purchase_receipt",
+   "fieldtype": "Check",
+   "label": "Enable Purchase Receipt"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_purchase_return",
+   "fieldtype": "Check",
+   "label": "Enable Purchase Return"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_internal_delivery_note",
+   "fieldtype": "Check",
+   "label": "Enable Internal Delivery Note"
+  },
+  {
+   "fieldname": "invoice_section",
+   "fieldtype": "Section Break",
+   "label": "Purchase Invoice"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_purchase_invoice",
+   "fieldtype": "Check",
+   "label": "Enable Purchase Invoice"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_internal_sales_invoice",
+   "fieldtype": "Check",
+   "label": "Enable Internal Sales Invoice"
+  },
+  {
+   "fieldname": "payments_section",
+   "fieldtype": "Section Break",
+   "label": "Payments"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_payment",
+   "fieldtype": "Check",
+   "label": "Enable Payment"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_payment_request",
+   "fieldtype": "Check",
+   "label": "Enable Payment Request"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-03-08 16:26:53.902463",
+ "modified_by": "Administrator",
+ "module": "Hicom Feature Manager",
+ "name": "Buying Feature Manager",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,136 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-08 14:07:11.211330",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "payment_section",
+  "enable_payment_entry",
+  "enable_payment_request",
+  "journal_section",
+  "enable_journal_entry",
+  "collections_section",
+  "enable_dunning",
+  "enable_invoice_discounting",
+  "returns_section",
+  "enable_credit_note",
+  "enable_debit_note",
+  "assets_section",
+  "enable_asset_capitalization",
+  "revaluation_section",
+  "enable_exchange_revaluation"
+ ],
+ "fields": [
+  {
+   "fieldname": "payment_section",
+   "fieldtype": "Section Break",
+   "label": "Payments"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_payment_entry",
+   "fieldtype": "Check",
+   "label": "Enable Payment Entry"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_payment_request",
+   "fieldtype": "Check",
+   "label": "Enable Payment Request"
+  },
+  {
+   "fieldname": "journal_section",
+   "fieldtype": "Section Break",
+   "label": "Journal"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_journal_entry",
+   "fieldtype": "Check",
+   "label": "Enable Journal Entry"
+  },
+  {
+   "fieldname": "collections_section",
+   "fieldtype": "Section Break",
+   "label": "Collections"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_dunning",
+   "fieldtype": "Check",
+   "label": "Enable Dunning"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_invoice_discounting",
+   "fieldtype": "Check",
+   "label": "Enable Invoice Discounting"
+  },
+  {
+   "fieldname": "returns_section",
+   "fieldtype": "Section Break",
+   "label": "Returns"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_credit_note",
+   "fieldtype": "Check",
+   "label": "Enable Credit Note"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_debit_note",
+   "fieldtype": "Check",
+   "label": "Enable Debit Note"
+  },
+  {
+   "fieldname": "assets_section",
+   "fieldtype": "Section Break",
+   "label": "Assets"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_asset_capitalization",
+   "fieldtype": "Check",
+   "label": "Enable Asset Capitalization"
+  },
+  {
+   "fieldname": "revaluation_section",
+   "fieldtype": "Section Break",
+   "label": "Revaluation"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_exchange_revaluation",
+   "fieldtype": "Check",
+   "label": "Enable Exchange Revaluation"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-03-08 16:27:14.667798",
+ "modified_by": "Administrator",
+ "module": "Hicom Feature Manager",
+ "name": "Accounts Feature Manager",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

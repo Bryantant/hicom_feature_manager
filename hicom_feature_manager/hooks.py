@@ -26,7 +26,7 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/hicom_feature_manager/css/hicom_feature_manager.css"
-# app_include_js = "/assets/hicom_feature_manager/js/hicom_feature_manager.js"
+app_include_js = "/assets/hicom_feature_manager/js/hfm_toggle_helper.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/hicom_feature_manager/css/hicom_feature_manager.css"
@@ -43,7 +43,57 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {
+	"Quotation": "public/js/forms/selling/quotation.js",
+	"Sales Order": "public/js/forms/selling/sales_order.js",
+	"Delivery Note": "public/js/forms/selling/delivery_note.js",
+	"Sales Invoice": [
+		"public/js/forms/selling/sales_invoice.js",
+		"public/js/forms/accounts/sales_invoice.js",
+	],
+	"POS Invoice": "public/js/forms/selling/pos_invoice.js",
+	"Supplier Quotation": "public/js/forms/buying/supplier_quotation.js",
+	"Purchase Order": "public/js/forms/buying/purchase_order.js",
+	"Purchase Receipt": "public/js/forms/buying/purchase_receipt.js",
+	"Purchase Invoice": [
+		"public/js/forms/buying/purchase_invoice.js",
+		"public/js/forms/accounts/purchase_invoice.js",
+	],
+	"Stock Entry": "public/js/forms/stock/stock_entry.js",
+	"Pick List": "public/js/forms/stock/pick_list.js",
+	"Packing Slip": "public/js/forms/stock/packing_slip.js",
+	"Quality Inspection": "public/js/forms/stock/quality_inspection.js",
+	"Delivery Trip": "public/js/forms/stock/delivery_trip.js",
+	"Shipment": "public/js/forms/stock/shipment.js",
+	"Payment Entry": "public/js/forms/accounts/payment_entry.js",
+	"Payment Request": "public/js/forms/accounts/payment_request.js",
+	"Journal Entry": "public/js/forms/accounts/journal_entry.js",
+	"Dunning": "public/js/forms/accounts/dunning.js",
+	"BOM": "public/js/forms/manufacturing/bom.js",
+	"Work Order": "public/js/forms/manufacturing/work_order.js",
+	"Job Card": "public/js/forms/manufacturing/job_card.js",
+	"Production Plan": "public/js/forms/manufacturing/production_plan.js",
+	"Subcontracting Order": "public/js/forms/manufacturing/subcontracting_order.js",
+	"Lead": "public/js/forms/crm/lead.js",
+	"Opportunity": "public/js/forms/crm/opportunity.js",
+	"Prospect": "public/js/forms/crm/prospect.js",
+	"Project": "public/js/forms/projects/project.js",
+	"Task": "public/js/forms/projects/task.js",
+	"Timesheet": "public/js/forms/projects/timesheet.js",
+	"Project Issue": "public/js/forms/projects/project_issue.js",
+	"Project Template": "public/js/forms/projects/project_template.js",
+	"Issue": "public/js/forms/support/issue.js",
+	"Warranty Claim": "public/js/forms/support/warranty_claim.js",
+	"Service Level Agreement": "public/js/forms/support/service_level_agreement.js",
+	"Asset": "public/js/forms/assets/asset.js",
+	"Asset Repair": "public/js/forms/assets/asset_repair.js",
+	"Asset Movement": "public/js/forms/assets/asset_movement.js",
+	"Asset Value Adjustment": "public/js/forms/assets/asset_value_adjustment.js",
+	"Asset Capitalization": "public/js/forms/assets/asset_capitalization.js",
+	"Asset Category": "public/js/forms/assets/asset_category.js",
+	"Maintenance Schedule": "public/js/forms/maintenance/maintenance_schedule.js",
+	"Maintenance Visit": "public/js/forms/maintenance/maintenance_visit.js",
+}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
@@ -137,13 +187,38 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+	"Selling Feature Manager": {
+		"on_update": "hicom_feature_manager.workspace_sync.selling.after_save",
+	},
+	"Buying Feature Manager": {
+		"on_update": "hicom_feature_manager.workspace_sync.buying.after_save",
+	},
+	"Stock Feature Manager": {
+		"on_update": "hicom_feature_manager.workspace_sync.stock.after_save",
+	},
+	"Accounts Feature Manager": {
+		"on_update": "hicom_feature_manager.workspace_sync.accounts.after_save",
+	},
+	"Manufacturing Feature Manager": {
+		"on_update": "hicom_feature_manager.workspace_sync.manufacturing.after_save",
+	},
+	"CRM Feature Manager": {
+		"on_update": "hicom_feature_manager.workspace_sync.crm.after_save",
+	},
+	"Projects Feature Manager": {
+		"on_update": "hicom_feature_manager.workspace_sync.projects.after_save",
+	},
+	"Support Feature Manager": {
+		"on_update": "hicom_feature_manager.workspace_sync.support.after_save",
+	},
+	"Assets Feature Manager": {
+		"on_update": "hicom_feature_manager.workspace_sync.assets.after_save",
+	},
+	"Maintenance Feature Manager": {
+		"on_update": "hicom_feature_manager.workspace_sync.maintenance.after_save",
+	},
+}
 
 # Scheduled Tasks
 # ---------------
@@ -246,4 +321,3 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
-

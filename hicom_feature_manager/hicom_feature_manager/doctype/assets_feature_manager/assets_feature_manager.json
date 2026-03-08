@@ -1,0 +1,91 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-09 01:20:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "master_section",
+  "enable_asset",
+  "enable_asset_category",
+  "operations_section",
+  "enable_asset_movement",
+  "enable_asset_maintenance",
+  "enable_asset_repair",
+  "enable_asset_value_adjustment"
+ ],
+ "fields": [
+  {
+   "fieldname": "master_section",
+   "fieldtype": "Section Break",
+   "label": "Masters"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_asset",
+   "fieldtype": "Check",
+   "label": "Enable Asset"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_asset_category",
+   "fieldtype": "Check",
+   "label": "Enable Asset Category"
+  },
+  {
+   "fieldname": "operations_section",
+   "fieldtype": "Section Break",
+   "label": "Operations"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_asset_movement",
+   "fieldtype": "Check",
+   "label": "Enable Asset Movement"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_asset_maintenance",
+   "fieldtype": "Check",
+   "label": "Enable Asset Maintenance"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_asset_repair",
+   "fieldtype": "Check",
+   "label": "Enable Asset Repair"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_asset_value_adjustment",
+   "fieldtype": "Check",
+   "label": "Enable Asset Value Adjustment"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-03-09 01:20:00.000000",
+ "modified_by": "Administrator",
+ "module": "Hicom Feature Manager",
+ "name": "Assets Feature Manager",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

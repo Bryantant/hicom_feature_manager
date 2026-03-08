@@ -1,0 +1,70 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-09 00:20:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "pipeline_section",
+  "enable_lead",
+  "enable_opportunity",
+  "masters_section",
+  "enable_prospect"
+ ],
+ "fields": [
+  {
+   "fieldname": "pipeline_section",
+   "fieldtype": "Section Break",
+   "label": "Sales Pipeline"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_lead",
+   "fieldtype": "Check",
+   "label": "Enable Lead"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_opportunity",
+   "fieldtype": "Check",
+   "label": "Enable Opportunity"
+  },
+  {
+   "fieldname": "masters_section",
+   "fieldtype": "Section Break",
+   "label": "Masters"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_prospect",
+   "fieldtype": "Check",
+   "label": "Enable Prospect"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-03-09 00:20:00.000000",
+ "modified_by": "Administrator",
+ "module": "Hicom Feature Manager",
+ "name": "CRM Feature Manager",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
